@@ -1,0 +1,5 @@
+REPO LINK: https://github.com/Moments-with-Em/Watson_FinalProject
+LIVE LINK: 
+
+AI USE 
+I used AI CHATGPT Astro 6 agent to help me write and debug my code
