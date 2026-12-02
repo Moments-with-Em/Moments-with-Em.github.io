@@ -2,83 +2,114 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home | Moments With Em</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Moments With Em is a Lubbock, Texas photography studio capturing nature, pets, and graduation milestones.">
+    <meta name="author" content="Em">
+    <meta name="robots" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Moments With Em | Photography in Lubbock, Texas">
+    <meta property="og:description" content="Nature, pet, and graduation photography made to keep life's best moments close.">
+    <meta name="theme-color" content="#f7f4ed">
+    <title>Moments With Em | Lubbock Photography</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
-<body id="top"> 
-    <header>
-<div class="logo">
-        <h1>Moments With Em</h1>
-    </div>
-    <nav>
-        <ul>
-            <li><a href="home.html">Home</a></li>
-            <li><a href="project one.html">nature</a></li>
-            <li><a href="project two.html">pets</a></li>
-            <li><a href="project three.html">graduation</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-    </nav>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <a class="wordmark" href="home.html" aria-label="Moments With Em home">Moments <span>With Em</span></a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="home.html" aria-current="page">Home</a>
+            <a href="project%20one.html">Nature</a>
+            <a href="project%20two.html">Pets</a>
+            <a href="project%20three.html">Graduation</a>
+            <a href="about.html">About</a>
+            <a class="nav-cta" href="contact.html">Get in touch</a>
+        </nav>
     </header>
 
-    <main>
-    <h1> Moments with Em Photography</h1>
-    <hero> <p> Capturing the joy in every moment</p>></hero>
-
-    <h2> Meet Em!</h2>
-    <p>Hi! My name is Em, I am a lubbock based photographer, I am passionate about capturing moments 
-        that last a life time.<p></p>
-        ---- image to the left--- 
-    <p><a href="projects.html">Learn more about me</a></p>
-
-    <h2> My Work</h2>
-    - Three images of my work iwth a link to each pacge type in the photo - have the photos rise"--- 
-    </main>
-
-    <footer>
---- socials---
-<p>Check me out on social media!</p>
-<ul class="footer-list">
-                        <li><a href="https://www.instagram.com/">Instagram</a></li>
-                        <li><a href="https://www.tiktok.com/">TikTok</a></li>
-                        <li><a href="https://www.youtube.com/">YouTube</a></li>
-                    </ul>
-    </footer>
-
-      <footer class="site-footer">
-        <div class="container">
-            <p class="footer-mark">Moments with Em</p>
-            <div class="footer-cols">
-                <div>
-                    <p class="footer-heading">Pages</p>
-                    <ul class="footer-list">
-                        <li><a href="#work">Work</a></li>
-                        <li><a href="#journal">Journal</a></li>
-                        <li><a href="#rates">Rates</a></li>
-                        <li><a href="#about">About</a></li>
-                        <li><a href="#book">Book a show</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <p class="footer-heading">Find me</p>
-                    <!-- TODO H33 ✅ [Lighthouse]: Do H9 first: without the library these icons disappear. What would a screen reader say for an icon? (Slide: Remove Unused CSS) -->
-                    <ul class="footer-list">
-                        <li><a href="https://www.instagram.com/">Instagram</a></li>
-                        <li><a href="https://www.tiktok.com/">TikTok</a></li>
-                        <li><a href="https://www.youtube.com/">YouTube</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <p class="footer-heading">Based in</p>
-                    <!-- TODO H34 ✅ [Eyes]: Bands search "photographer + city". The footer is on every page: does it say where Remi works? (Slide: Local SEO) -->
-                    <p>Lubbock, Texas. Shooting shows across West Texas and anywhere a van van get to.</p>
+    <main id="main">
+        <section class="hero page-wrap" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow">LUBBOCK, TEXAS · PHOTOGRAPHY BY EM</p>
+                <h1 id="hero-title">Little moments.<br><span>Big memories.</span></h1>
+                <p class="hero-text">From windswept West Texas afternoons to the people and pets you love, let's make photographs that feel like you.</p>
+                <div class="button-row">
+                    <a class="button button-primary" href="#collections">Explore the galleries</a>
+                    <a class="button button-quiet" href="about.html">Meet Em <span aria-hidden="true">→</span></a>
                 </div>
             </div>
-            </footer>
-    </body>
+            <figure class="hero-art">
+                <img src="media/nature.svg" width="900" height="650" alt="Illustrated West Texas hills beneath a warm evening sky">
+                <figcaption>Demo artwork · replace with an original photograph</figcaption>
+            </figure>
+        </section>
+
+        <section class="section page-wrap" id="collections" aria-labelledby="collections-title">
+            <div class="section-heading">
+                <p class="eyebrow">A FEW FAVORITE THINGS</p>
+                <h2 id="collections-title">Find your moment</h2>
+                <p>Every gallery is a starting point for the story you'd like to tell.</p>
+            </div>
+            <div class="collection-grid">
+                <article class="collection-card">
+                    <a href="project%20one.html">
+                        <img src="media/nature.svg" width="900" height="650" alt="Illustration of a sunset over West Texas hills" loading="lazy">
+                        <span class="card-copy"><span class="card-kicker">OUTDOORS</span><span class="card-title">Nature</span><span class="card-link">Explore the gallery <span aria-hidden="true">↗</span></span></span>
+                    </a>
+                </article>
+                <article class="collection-card">
+                    <a href="project%20two.html">
+                        <img src="media/pets.svg" width="900" height="650" alt="Illustration of a happy dog ready for a portrait" loading="lazy">
+                        <span class="card-copy"><span class="card-kicker">THE WHOLE FAMILY</span><span class="card-title">Pets</span><span class="card-link">Explore the gallery <span aria-hidden="true">↗</span></span></span>
+                    </a>
+                </article>
+                <article class="collection-card">
+                    <a href="project%20three.html">
+                        <img src="media/graduation.svg" width="900" height="650" alt="Illustration of a graduate celebrating with a cap and diploma" loading="lazy">
+                        <span class="card-copy"><span class="card-kicker">A NEW CHAPTER</span><span class="card-title">Graduation</span><span class="card-link">Explore the gallery <span aria-hidden="true">↗</span></span></span>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <section class="story-band">
+            <div class="story-inner page-wrap">
+                <div>
+                    <p class="eyebrow">BEHIND THE CAMERA</p>
+                    <h2>Photos that feel like <em>your</em> life.</h2>
+                </div>
+                <p>Easygoing sessions, thoughtful details, and room to be yourself. I'm Em, a Lubbock-based photographer who loves helping people hold on to the moments that matter.</p>
+                <a class="text-link" href="about.html">A little more about me <span aria-hidden="true">→</span></a>
+            </div>
+        </section>
+
+        <section class="section page-wrap video-section" aria-labelledby="video-title">
+            <div class="section-heading">
+                <p class="eyebrow">A MOVING MOMENT</p>
+                <h2 id="video-title">A little more than a still</h2>
+                <p>This sample YouTube embed is a demo. Swap in your own video before publishing.</p>
+            </div>
+            <div class="video-frame">
+                <iframe src="https://www.youtube-nocookie.com/embed/mKkP86vDZAk?rel=0" title="Photography showreel video demo" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <section class="booking-band page-wrap">
+            <p class="eyebrow">READY WHEN YOU ARE</p>
+            <h2>Let's make something worth keeping.</h2>
+            <a class="button button-light" href="contact.html">Plan a session <span aria-hidden="true">→</span></a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="wordmark footer-wordmark" href="home.html">Moments <span>With Em</span></a>
+        <p>Photographing life's good stuff in Lubbock, Texas.</p>
+        <nav aria-label="Footer navigation">
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="#main">Back to top ↑</a>
+        </nav>
+        <small>© <span>Moments With Em</span> · Demo portfolio</small>
+    </footer>
+</body>
 </html>

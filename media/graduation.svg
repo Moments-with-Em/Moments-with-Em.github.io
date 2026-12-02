@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650" viewBox="0 0 900 650" role="img" aria-labelledby="title description">
+  <title id="title">A graduation celebration</title>
+  <desc id="description">A smiling graduate in a cap and gown holds a diploma as confetti falls.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1">
+      <stop stop-color="#d5e0dc"/>
+      <stop offset="1" stop-color="#f2d4b8"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="650" fill="url(#bg)"/>
+  <circle cx="450" cy="285" r="220" fill="#fff8ed" opacity=".56"/>
+  <g fill="#b96548">
+    <path d="m178 119 17 42-17 42-17-42z"/><path d="m703 92 13 32-13 32-13-32z"/>
+    <path d="m760 289 15 37-15 37-15-37z"/><path d="m151 340 12 30-12 30-12-30z"/>
+  </g>
+  <g fill="#547d70">
+    <circle cx="251" cy="232" r="10"/><circle cx="666" cy="207" r="12"/><circle cx="247" cy="439" r="8"/><circle cx="680" cy="437" r="9"/>
+  </g>
+  <path d="M283 650q18-189 167-193 149 4 167 193Z" fill="#355648"/>
+  <path d="M355 305q-20-132 95-137 115 5 95 137l-22 119q-31 45-73 45t-73-45Z" fill="#bd7d54"/>
+  <path d="M355 309q94 39 190 0v115q-26 48-95 48t-95-48Z" fill="#d49868"/>
+  <path d="M350 283q100-81 200 0-5 42-15 56-86-45-170 0-10-14-15-56Z" fill="#355648"/>
+  <path d="m450 180 140 43-140 43-140-43z" fill="#243d34"/>
+  <path d="M581 226v75" stroke="#b96548" stroke-width="8"/>
+  <circle cx="581" cy="308" r="12" fill="#b96548"/>
+  <path d="M383 352q18-17 36 0M481 352q18-17 36 0" fill="none" stroke="#49382f" stroke-linecap="round" stroke-width="9"/>
+  <path d="M416 390q34 28 68 0" fill="none" stroke="#7f463c" stroke-linecap="round" stroke-width="8"/>
+</svg>

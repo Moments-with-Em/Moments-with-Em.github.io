@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650" viewBox="0 0 900 650" role="img" aria-labelledby="title description">
+  <title id="title">West Texas sunset</title>
+  <desc id="description">Warm sunset over distant hills, grasses, and a winding trail.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#b9c9c4"/>
+      <stop offset=".58" stop-color="#f0bd95"/>
+      <stop offset="1" stop-color="#f3d9ad"/>
+    </linearGradient>
+    <linearGradient id="ground" x2="0" y2="1">
+      <stop stop-color="#8f9c70"/>
+      <stop offset="1" stop-color="#4c6855"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="650" fill="url(#sky)"/>
+  <circle cx="650" cy="210" r="82" fill="#fff0c8"/>
+  <path d="M0 370 115 304l105 38 139-119 123 120 124-66 132 82 110-53 52 34v180H0Z" fill="#a6a987"/>
+  <path d="M0 433 137 360l109 47 128-89 127 96 114-65 99 68 111-65 75 40v171H0Z" fill="#788a67"/>
+  <path d="M0 496q202-114 401-27t499-10v191H0Z" fill="url(#ground)"/>
+  <path d="M450 650q78-95 165-119 82-23 155-17-88 38-126 136Z" fill="#d2b27b"/>
+  <g fill="none" stroke="#e8d1a0" stroke-linecap="round" stroke-width="5" opacity=".8">
+    <path d="M90 650q17-90 2-165M126 650q30-65 50-115M785 650q-14-73 7-143M826 650q28-71 48-101"/>
+  </g>
+  <g fill="#e8d1a0">
+    <ellipse cx="92" cy="484" rx="6" ry="15" transform="rotate(-20 92 484)"/>
+    <ellipse cx="176" cy="540" rx="6" ry="15" transform="rotate(34 176 540)"/>
+    <ellipse cx="798" cy="518" rx="6" ry="15" transform="rotate(18 798 518)"/>
+  </g>
+</svg>

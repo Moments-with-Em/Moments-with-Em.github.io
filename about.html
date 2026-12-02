@@ -2,24 +2,59 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Me | Moments With Em</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Meet Em, a Lubbock-based photographer who loves capturing nature, pets, and life's milestones.">
+    <meta name="author" content="Em">
+    <meta name="robots" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="About Em | Moments With Em Photography">
+    <meta property="og:description" content="Get to know Em and the thoughtful, relaxed approach behind Moments With Em photography.">
+    <meta name="theme-color" content="#f7f4ed">
+    <title>About Em | Moments With Em</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
-<body id="top"> 
-    <header>
-
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <a class="wordmark" href="home.html" aria-label="Moments With Em home">Moments <span>With Em</span></a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="home.html">Home</a>
+            <a href="project%20one.html">Nature</a>
+            <a href="project%20two.html">Pets</a>
+            <a href="project%20three.html">Graduation</a>
+            <a href="about.html" aria-current="page">About</a>
+            <a class="nav-cta" href="contact.html">Get in touch</a>
+        </nav>
     </header>
-
-    <main>
-
+    <main id="main" class="page-wrap">
+        <section class="page-intro">
+            <p class="eyebrow">A LITTLE ABOUT ME</p>
+            <h1>Hi, I'm Em.</h1>
+            <p class="lead">Photographer, memory-keeper, and your biggest fan in front of the camera.</p>
+        </section>
+        <section class="about-layout">
+            <figure class="about-art">
+                <img src="media/nature.svg" width="900" height="650" alt="Demo illustration of a sun setting over the wide West Texas landscape">
+                <figcaption>Demo artwork · add a photo of yourself here</figcaption>
+            </figure>
+            <div class="prose">
+                <h2>Good photographs start with feeling comfortable.</h2>
+                <p>I'm a Lubbock-based photographer who believes the best pictures happen when you can relax, be yourself, and enjoy the moment. Whether we're exploring an open landscape, celebrating your graduate, or letting your pet steal the show, I'll help the session feel easy and personal.</p>
+                <p>Moments With Em is a place for the little details and big milestones that make a life yours. I can't wait to hear what you'd like to remember.</p>
+                <a class="button button-primary" href="contact.html">Let's plan a session</a>
+            </div>
+        </section>
+        <section class="values-grid" aria-label="What to expect">
+            <article><span aria-hidden="true">01</span><h2>Relaxed</h2><p>No stiff poses required. We'll keep things natural and make space for the real moments.</p></article>
+            <article><span aria-hidden="true">02</span><h2>Personal</h2><p>Your session is shaped around the people, places, and small details that matter to you.</p></article>
+            <article><span aria-hidden="true">03</span><h2>West Texas</h2><p>Based in Lubbock, with room to explore the wide-open places nearby.</p></article>
+        </section>
     </main>
-
-    <footer>
-
+    <footer class="site-footer">
+        <a class="wordmark footer-wordmark" href="home.html">Moments <span>With Em</span></a>
+        <p>Photographing life's good stuff in Lubbock, Texas.</p>
+        <nav aria-label="Footer navigation"><a href="home.html">Home</a><a href="contact.html">Contact</a><a href="#main">Back to top ↑</a></nav>
+        <small>© Moments With Em · Demo portfolio</small>
     </footer>
-    </body>
+</body>
 </html>

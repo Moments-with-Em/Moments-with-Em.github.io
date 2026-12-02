@@ -2,24 +2,54 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nature| Moments With Em</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore nature photography inspired by the open skies and warm evening light around Lubbock, Texas.">
+    <meta name="author" content="Em">
+    <meta name="robots" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Nature Photography | Moments With Em">
+    <meta property="og:description" content="A demo nature gallery celebrating the colors and open spaces of West Texas.">
+    <meta name="theme-color" content="#f7f4ed">
+    <title>Nature Photography | Moments With Em</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
-<body id="top"> 
-    <header>
-
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <a class="wordmark" href="home.html" aria-label="Moments With Em home">Moments <span>With Em</span></a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="home.html">Home</a>
+            <a href="project%20one.html" aria-current="page">Nature</a>
+            <a href="project%20two.html">Pets</a>
+            <a href="project%20three.html">Graduation</a>
+            <a href="about.html">About</a>
+            <a class="nav-cta" href="contact.html">Get in touch</a>
+        </nav>
     </header>
-
-    <main>
-
+    <main id="main" class="page-wrap">
+        <section class="project-layout">
+            <div class="project-copy">
+                <p class="eyebrow">THE OUTDOORS · WEST TEXAS</p>
+                <h1>Nature, at its own pace.</h1>
+                <p class="lead">Wide skies, little details, and the kind of light that makes you stop for a second.</p>
+                <p>Bring your favorite trail, a place you've always wanted to explore, or simply a little time to wander. We'll make room for the landscape and the moments you find in it.</p>
+                <a class="button button-primary" href="contact.html">Ask about a session</a>
+            </div>
+            <figure class="project-art">
+                <img src="media/nature.svg" width="900" height="650" alt="Demo illustration of rolling West Texas hills at sunset">
+                <figcaption>Demo illustration · replace with an original nature photograph</figcaption>
+            </figure>
+        </section>
+        <section class="note-band">
+            <h2>Make the place part of the story.</h2>
+            <p>Open space, familiar paths, and favorite details can all find a place in your gallery.</p>
+        </section>
     </main>
-
-    <footer>
-
+    <footer class="site-footer">
+        <a class="wordmark footer-wordmark" href="home.html">Moments <span>With Em</span></a>
+        <p>Photographing life's good stuff in Lubbock, Texas.</p>
+        <nav aria-label="Footer navigation"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="#main">Back to top ↑</a></nav>
+        <small>© Moments With Em · Demo portfolio</small>
     </footer>
-    </body>
+</body>
 </html>

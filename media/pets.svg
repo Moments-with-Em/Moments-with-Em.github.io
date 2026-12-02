@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650" viewBox="0 0 900 650" role="img" aria-labelledby="title description">
+  <title id="title">A friendly dog portrait</title>
+  <desc id="description">A cheerful golden dog wearing a blue bandana against a soft peach background.</desc>
+  <defs>
+    <linearGradient id="backdrop" x2="1" y2="1">
+      <stop stop-color="#f2d8bf"/>
+      <stop offset="1" stop-color="#d8e4d7"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="650" fill="url(#backdrop)"/>
+  <circle cx="450" cy="312" r="235" fill="#f8e9d8" opacity=".65"/>
+  <path d="M271 234q-126-112-161 52-28 132 115 145M629 234q126-112 161 52 28 132-115 145" fill="#ae7046"/>
+  <path d="M290 202q160-103 320 0l44 219q-8 147-204 162-196-15-204-162Z" fill="#d69a5e"/>
+  <path d="M337 341q27-29 57 0M506 341q27-29 57 0" fill="none" stroke="#49382f" stroke-linecap="round" stroke-width="16"/>
+  <ellipse cx="450" cy="411" rx="101" ry="71" fill="#f5d4ac"/>
+  <ellipse cx="450" cy="389" rx="31" ry="23" fill="#49382f"/>
+  <path d="M450 410v35q-28 30-58 0M450 445q30 29 59 0" fill="none" stroke="#49382f" stroke-linecap="round" stroke-width="9"/>
+  <path d="M281 509q169 89 338 0l-51 88H332Z" fill="#547d86"/>
+  <path d="m450 544 33 53h-66Z" fill="#e4b66e"/>
+  <g fill="#fff8ec" opacity=".88">
+    <circle cx="157" cy="166" r="10"/><circle cx="720" cy="145" r="13"/><circle cx="757" cy="530" r="8"/><circle cx="182" cy="528" r="12"/>
+  </g>
+</svg>
