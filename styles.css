@@ -540,6 +540,34 @@ figcaption {
     padding-block: 5rem;
 }
 
+.outdoor-gallery {
+    padding-bottom: 5rem;
+}
+
+.outdoor-gallery .section-heading {
+    margin-bottom: 1.5rem;
+}
+
+.outdoor-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+.outdoor-gallery-grid figure {
+    overflow: hidden;
+    margin: 0;
+    aspect-ratio: 1;
+    border-radius: var(--radius-card);
+    background: var(--color-sage);
+}
+
+.outdoor-gallery-grid img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
 .project-copy h1 {
     font-size: clamp(2.8rem, 6vw, 4.7rem);
 }
@@ -655,6 +683,11 @@ figcaption {
     .values-grid,
     .video-grid {
         grid-template-columns: 1fr;
+    }
+
+    .outdoor-gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.75rem;
     }
 
     .collection-card a,
