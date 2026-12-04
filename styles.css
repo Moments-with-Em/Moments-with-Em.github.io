@@ -540,21 +540,29 @@ figcaption {
     padding-block: 5rem;
 }
 
-.outdoor-gallery {
+.outdoor-gallery,
+.pet-gallery,
+.portrait-gallery {
     padding-bottom: 5rem;
 }
 
-.outdoor-gallery .section-heading {
+.outdoor-gallery .section-heading,
+.pet-gallery .section-heading,
+.portrait-gallery .section-heading {
     margin-bottom: 1.5rem;
 }
 
-.outdoor-gallery-grid {
+.outdoor-gallery-grid,
+.pet-gallery-grid,
+.portrait-gallery-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 1.25rem;
 }
 
-.outdoor-gallery-grid figure {
+.outdoor-gallery-grid figure,
+.pet-gallery-grid figure,
+.portrait-gallery-grid figure {
     overflow: hidden;
     margin: 0;
     aspect-ratio: 1;
@@ -562,7 +570,9 @@ figcaption {
     background: var(--color-sage);
 }
 
-.outdoor-gallery-grid img {
+.outdoor-gallery-grid img,
+.pet-gallery-grid img,
+.portrait-gallery-grid img {
     width: 100%;
     height: 100%;
     object-fit: cover;
@@ -685,7 +695,9 @@ figcaption {
         grid-template-columns: 1fr;
     }
 
-    .outdoor-gallery-grid {
+    .outdoor-gallery-grid,
+    .pet-gallery-grid,
+    .portrait-gallery-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 0.75rem;
     }
