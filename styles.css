@@ -153,6 +153,25 @@ h2 {
     color: var(--color-terracotta);
 }
 
+.site-footer nav a.instagram-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.instagram-link svg {
+    width: 1.1rem;
+    height: 1.1rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+}
+
+.instagram-link svg .instagram-dot {
+    fill: currentColor;
+    stroke: none;
+}
+
 .site-nav .nav-cta {
     padding: 0.65rem 1rem;
     border: 1px solid var(--color-forest);
@@ -258,8 +277,14 @@ h2 {
 }
 
 .portrait-project-art img {
-    aspect-ratio: 4 / 5;
-    object-position: center bottom;
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: 32rem;
+    max-height: 75vh;
+    aspect-ratio: auto;
+    margin-inline: auto;
+    object-fit: contain;
 }
 
 .hero-art {
@@ -553,6 +578,38 @@ figcaption {
 
 .project-layout {
     padding-block: 5rem;
+}
+
+.project-layout-dark {
+    position: relative;
+    isolation: isolate;
+    padding: clamp(2rem, 5vw, 4rem);
+}
+
+.project-layout-dark::before {
+    position: absolute;
+    z-index: -1;
+    inset-block: 0;
+    left: 50%;
+    width: 100vw;
+    transform: translateX(-50%);
+    background: #294438;
+    content: "";
+}
+
+.project-layout-dark h1,
+.project-layout-dark .eyebrow,
+.project-layout-dark p:not(.eyebrow) {
+    color: white;
+}
+
+.project-layout-dark .button-primary {
+    background: var(--color-paper);
+    color: #294438;
+}
+
+.project-layout-dark .button-primary:hover {
+    background: var(--color-white);
 }
 
 .outdoor-gallery,
