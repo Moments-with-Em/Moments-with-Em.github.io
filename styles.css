@@ -257,6 +257,11 @@ h2 {
     box-shadow: var(--shadow-soft);
 }
 
+.portrait-project-art img {
+    aspect-ratio: 4 / 5;
+    object-position: center bottom;
+}
+
 .hero-art {
     animation: rise-in 750ms 100ms ease-out both;
 }
@@ -298,7 +303,7 @@ figcaption {
     position: relative;
     display: block;
     overflow: hidden;
-    min-height: 21rem;
+    height: 21rem;
     border-radius: var(--radius-card);
     background: var(--color-sage);
     text-decoration: none;
@@ -307,9 +312,16 @@ figcaption {
 .collection-card img {
     width: 100%;
     height: 100%;
-    min-height: 21rem;
     object-fit: cover;
     transition: transform 350ms ease;
+}
+
+.collection-card img.fall-portrait {
+    object-position: center 50%;
+}
+
+.collection-card img.portrait-card-image {
+    object-position: center 15%;
 }
 
 .collection-card a:hover img,
@@ -328,6 +340,7 @@ figcaption {
 }
 
 .card-kicker {
+    color: rgb(255 255 255 / 78%);
     font-size: 0.7rem;
     font-weight: 700;
     letter-spacing: 0.13em;
@@ -335,11 +348,13 @@ figcaption {
 
 .card-title {
     margin-bottom: 0;
+    color: white;
     font-family: var(--font-display);
     font-size: 2rem;
 }
 
 .card-link {
+    color: rgb(255 255 255 / 82%);
     font-size: 0.88rem;
     font-weight: 600;
 }
@@ -704,7 +719,7 @@ figcaption {
 
     .collection-card a,
     .collection-card img {
-        min-height: 17rem;
+        height: 17rem;
     }
 
     .story-inner {
