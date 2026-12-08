@@ -153,7 +153,14 @@ h2 {
     color: var(--color-terracotta);
 }
 
-.site-footer nav a.instagram-link {
+.footer-social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.site-footer nav a.instagram-link,
+.site-footer nav a.facebook-link {
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;
@@ -170,6 +177,29 @@ h2 {
 .instagram-link svg .instagram-dot {
     fill: currentColor;
     stroke: none;
+}
+
+.facebook-link svg {
+    width: 1.1rem;
+    height: 1.1rem;
+    fill: currentColor;
+}
+
+.contact-social-links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.contact-social-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--color-white);
+    font-weight: 600;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
 }
 
 .site-nav .nav-cta {
@@ -424,13 +454,15 @@ figcaption {
 
 .video-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 1fr);
     gap: 1.25rem;
 }
 
 .video-item {
     min-width: 0;
-    margin-inline: 0;
+    width: min(100%, 315px);
+    margin-inline: auto;
+    text-align: center;
 }
 
 .video-frame {
@@ -439,6 +471,12 @@ figcaption {
     border-radius: var(--radius-card);
     background: #25302c;
     box-shadow: var(--shadow-soft);
+}
+
+.video-frame.instagram-frame {
+    height: 560px;
+    aspect-ratio: auto;
+    background: #25302c;
 }
 
 .video-frame iframe,
@@ -554,12 +592,15 @@ figcaption {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 2rem;
-    padding-block: 2rem 5rem;
-    border-top: 1px solid var(--color-line);
+    margin-bottom: 5rem;
+    padding: clamp(2rem, 5vw, 4rem);
+    border-radius: var(--radius-card);
+    background: var(--color-forest);
+    color: var(--color-white);
 }
 
 .values-grid article > span {
-    color: var(--color-terracotta);
+    color: var(--color-sage);
     font-size: 0.8rem;
     font-weight: 700;
 }
@@ -570,10 +611,18 @@ figcaption {
     font-size: 1.8rem;
 }
 
+.values-grid h2 {
+    color: var(--color-white);
+}
+
 .values-grid p,
 .note-band p {
     margin-bottom: 0;
     color: var(--color-muted);
+}
+
+.values-grid p {
+    color: var(--color-sage);
 }
 
 .project-layout {
@@ -665,6 +714,10 @@ figcaption {
     background: var(--color-sage);
 }
 
+.note-band .button {
+    margin-top: 1rem;
+}
+
 .contact-main {
     display: grid;
     min-height: 65vh;
@@ -681,11 +734,17 @@ figcaption {
     max-width: 42rem;
 }
 
+.contact-card h1 {
+    color: var(--color-forest);
+}
+
 .contact-note {
     margin-block: 2.5rem;
     padding: 1.5rem;
     border-left: 4px solid var(--color-terracotta);
-    background: var(--color-white);
+    background: var(--color-forest);
+    color: var(--color-white);
+    text-align: center;
 }
 
 .contact-note h2 {
@@ -695,7 +754,7 @@ figcaption {
 
 .contact-note p {
     margin-bottom: 0;
-    color: var(--color-muted);
+    color: var(--color-white);
 }
 
 @keyframes rise-in {

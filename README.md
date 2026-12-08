@@ -1,1 +1,5 @@
 
+This project for me was the final push I needed to feel confident I could use what I learned in this class outside of it. 
+When building my design it was cool to be able to build a website that could look exactly how I wanted it. I wanted something that would be easy to navigate and would be a good platform focusing on my work looking with a mix of green, brown, and warm whites. I also know that it will be something that will be easy for me to put more photos into in the future. 
+I learned the importance of planning your design ahead. This way you can streamline building the website. I learned about using co-polit with Visual Studio Code. This makes setting up your website much quicker, however you still need to make sure it is based off of your own design, and that you understand the code you are looking at so you can make the necessary changes and replace things, such as the paragraphs with your own words. 
+I also learned that I know more than I thought, however I know as I continue building my own websites, I will learn a lot.
